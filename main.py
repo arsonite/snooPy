@@ -17,6 +17,8 @@ import sys
 
 # Third-party imports
 from teatype.enum import XTerm
+from teatype.logging import *
+from teatype.io import clear_shell, file, path, shell
 
 # Local imports
 from src.banners import app_banner
@@ -24,7 +26,9 @@ from src.workspace import setup_workspace
 
 if __name__ == "__main__":
     try:
-        app_banner()
+        clear_shell()
+        
+        log(app_banner())
     
         workspace_path, profiles_path = setup_workspace()
     except KeyboardInterrupt:

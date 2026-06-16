@@ -20,9 +20,9 @@ def app_banner() -> str:
     Print the application banner.
     """
     banner = f"""
-{XTerm.CYAN}╔════════════════════════════════════╗
-║            {XTerm.WHITE}S N O O P Y{XTerm.CYAN}             ║
-║   {XTerm.YELLOW}Video • Image • Audio Converter{XTerm.CYAN}  ║
+{XTerm.YELLOW}╔════════════════════════════════════╗
+║            {XTerm.WHITE}S N O O P Y{XTerm.YELLOW}             ║
+║   {XTerm.CYAN}Fetch your API • Test your API{XTerm.YELLOW}   ║
 ╚════════════════════════════════════╝{XTerm.RESET}
 """
     return banner
